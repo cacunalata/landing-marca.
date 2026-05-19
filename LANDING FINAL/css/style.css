@@ -1,0 +1,167 @@
+.encabezado{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    width: 400px; 
+    height: auto;
+    position: static; 
+    margin-top: 180px;
+}
+
+h1{
+    color:rgb(161, 79, 20);
+    background-color: bisque;
+    font-size: 9rem;
+    font-family:'Dancing Script', cursive;
+    padding: 46px;
+    margin-bottom: -50px;
+}
+
+h2, p{
+    color: rgb(255, 255, 255);
+    background-color: rgb(107, 52, 13);
+    margin: 0;
+    padding: 100px;
+    margin-left: 10px;
+    margin-right: 10px;
+    box-sizing: border-box;
+    text-align: left;
+    padding-left: 350px;
+    
+}
+
+h2{
+    font-size: 3rem;
+    text-align: left;
+    margin-left: 10px;
+    padding-bottom: 20px;
+    
+}
+
+img{
+    width: 280px;
+    height: auto;
+    position: relative;
+    top: -400px;
+    margin-right: 80px;
+    margin-left: 30px;
+}
+
+p{
+    font-size: 17px;
+    text-align: left;
+    margin-left: 10px;
+    padding-top: 10px;
+}
+
+
+.contenedor-cajas {
+    display: flex;
+    justify-content: center;     
+    gap: 60px;                    
+}
+
+.caja {
+    width: 350px;                
+    height: 350px;              
+    background: #72380f;         
+    color: white;          
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-top: -599px;
+    text-align: center;
+    padding-top: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.5rem; 
+}
+
+.caja-principal {
+    width: 500px;
+    height: 400px;
+}
+
+
+.caja-principal img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 330px;
+}
+
+.producto1{
+    position: relative;
+    top: -80px;
+}
+
+.texto1{
+    color: rgb(255, 174, 128);
+    font-size: 30px;
+    position: relative;
+    margin-top: -60px;
+}
+
+.producto2{
+    position: relative;
+    top: -80px;
+}
+
+.texto2{
+    color: rgb(255, 174, 128);
+    font-size: 30px;
+    position: relative;
+    margin-top: -60px;
+}
+
+.producto3{
+    position: relative;
+    top: -80px;
+}
+
+.texto3{
+    color: rgb(255, 174, 128);
+    font-size: 30px;
+    position: relative;
+    margin-top: -45px;
+}
+
+.texto4{
+    font-size: 18px;
+}
+.texto5{
+    font-size: 20px;
+}
+.texto6{
+    font-size: 18px;
+}
+
+.texto-productos{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    font-size: 80px;
+    color: rgb(0, 0, 0);
+    position: relative;
+    top: -500px;
+    font-family:'Dancing Script', cursive;;
+}
+
+.contenedorfooter{
+    background-color: rgb(195, 168, 108);
+    padding: 80px;
+}
+
+.texto-final{
+    font-family:'Dancing Script', cursive;
+    font-size: 60px;
+    color: rgb(131, 64, 26)
+}
+
+.ubicación{
+    font-family:'Lucida Sans';
+    font-size: 1rem;
+    }
+
